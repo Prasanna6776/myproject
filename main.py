@@ -4,3 +4,4 @@ c = a + b
 d = c - a
 e = c * d
 f = d / e
+g = e ^ f
